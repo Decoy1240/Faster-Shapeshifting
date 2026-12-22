@@ -200,7 +200,7 @@
 	QDEL_NULL(gangy_form)
 	. = ..()
 	owner.Immobilize(1 FAST_TURNS)
-	owner.do_jitter_animation(1 TURN)
+	owner.do_jitter_animation(1 TURNS)
 
 //MIST FORM
 /datum/discipline_power/protean/mist_form
@@ -247,10 +247,10 @@
 /datum/discipline_power/protean/mist_form/deactivate()
 	UnregisterSignal(owner, COMSIG_LIVING_RETURNED_FROM_SHAPESHIFT)
 	. = ..()
-		mist_form.Remove(owner)
-		QDEL_NULL(mist_form)
-		owner.Immobilize(1 FAST_TURNS)
-		owner.do_jitter_animation(1 TURN)
+	mist_form.Remove(owner)
+	QDEL_NULL(mist_form)
+	owner.Immobilize(1 FAST_TURNS)
+	owner.do_jitter_animation(1 TURNS)
 
 /datum/action/cooldown/spell/shapeshift/gangrel
 	abstract_type = /datum/action/cooldown/spell/shapeshift/gangrel
